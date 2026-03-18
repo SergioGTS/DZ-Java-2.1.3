@@ -1,3 +1,14 @@
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+.kotlin
+.iml
+.out
+iml
+out
+.idea
+idea
+
 ### IntelliJ IDEA ###
 out/
 !**/src/main/**/out/
@@ -7,7 +18,8 @@ out/
 .out
 iml
 out
-
+.idea
+idea
 ### Eclipse ###
 .apt_generated
 .classpath
@@ -32,3 +44,4 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+
